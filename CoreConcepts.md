@@ -6,10 +6,12 @@ x2 is based on a few simple yet powerful concepts, most of which are already fam
 
 ### Events
 
-## Conceptual Elements
+## Structural Components
 
 ### Hubs
 
 ### Flows
+
+### Cases
 
 ### Links
