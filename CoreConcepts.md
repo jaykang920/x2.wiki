@@ -1,4 +1,4 @@
-x2 is based on a few simple yet powerful concepts, most of which are already familiar to us.
+x2 is based on a few simple yet powerful concepts, most of which are already familiar to us. In a nutshell, it encourages loosely coupled event-driven systems.
 
 ## Shared Knowledge
 
