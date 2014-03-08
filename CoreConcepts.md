@@ -2,7 +2,7 @@ x2 is based on a few simple yet powerful concepts, most of which are already fam
 
 ## Shared Knowledge
 
-Distributed applications usually depend on certain knowledge shared among peers: common data structure and message format.
+Distributed applications usually depend on certain knowledge shared among their participating peers. This kind of shared knowledge includes common data structure and communication message format.
 
 ### Cells
 
