@@ -6,7 +6,13 @@ Distributed applications usually depend on certain knowledge shared among their 
 
 ### Cells
 
+A _cell_ is a predefined common data structure shared among x2 processes that serves a single application context. 
+
 ### Events
+
+An _event_ is just a special kind of cell that can travel across different flows. In order for a recipient to identify the events it receives, events carry their own type identifiers unique within a single application context.
+
+Basically being a cell, an event may contain another cells, hence another events.
 
 ## Structural Components
 
