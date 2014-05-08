@@ -8,11 +8,11 @@ The shared knowledge of an application, defined in definition files, are _x-pile
 
 ### Cells
 
-A _cell_ is a predefined common data structure shared among x2 processes that serves a single application context. As a composite data record, a cell contains one or more _properties_ whose data types may be either primitive or composite (another cell).
+A _cell_ is a predefined common data structure shared among x2 processes that serves a single application domain. As a composite data record, a cell contains one or more _properties_ whose data types may be either primitive or composite (another cell).
 
 ### Events
 
-An _event_ is just a special kind of cell that can travel across different flows. In order for a recipient to identify the events it receives, events carry their own type identifiers unique within a single application context.
+An _event_ is just a special kind of cell that can travel across different flows. In order for a recipient to identify the events it receives, events carry their own type identifiers unique within a single application domain.
 
 Basically being a cell, an event may contain another cells, hence another events.
 
