@@ -18,7 +18,7 @@ Basically being a cell, an event may contain another cells, hence another events
 
 ## Structural Components
 
-An x2 process consists of a few basic constructs; basically flows and hubs, and links if it supports inter-process communication.
+Structural components are used to organize an x2 application with a simple and unified design approach.
 
 ### Flows
 
