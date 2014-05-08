@@ -4,11 +4,11 @@ Any port of x2 is required to implement all of the core concepts described below
 
 Distributed applications usually depend on certain knowledge shared among their participating peers. This kind of shared knowledge includes common data structure and communication message format.
 
-The shared knowledge of an application, defined in definition files, are _x-piled_ (trans-piled or cross-piled) into corresponding source files to form a part of the entire application.
+The shared knowledge of an application, defined in definition files, are _x-piled_ (means trans-piled or cross-piled) into corresponding source files to form a part of the entire application.
 
 ### Cells
 
-A _cell_ is a predefined common data structure shared among x2 processes that serves a single application context. As a composite data record, a cell contains one or more _properties_ with finite data types. A property data type may be primitive or composite (another cell).
+A _cell_ is a predefined common data structure shared among x2 processes that serves a single application context. As a composite data record, a cell contains one or more _properties_ whose data types may be either primitive or composite (another cell).
 
 ### Events
 
@@ -18,10 +18,20 @@ Basically being a cell, an event may contain another cells, hence another events
 
 ## Structural Components
 
+An x2 process consists of a few basic constructs; basically flows and hubs, and links if it supports inter-process communication.
+
 ### Flows
 
-A _flow_ is an independent execution context that consumes or produces events. Flows need to be attached to the hub in order to be notified with application events.
+A _flow_ is an independent execution unit that consumes or produces events. Flows need to be attached to the hub in order to be notified with application events. Each flow has its own event queue (if required) and execution context, but its implementation details are not regulated.
+
+Please note that a flow is not necessarily a thread. Though we usually use single-threaded flows to make things simple, some flows may run multiple threads simultaneously. A few flows do not even have its own thread so that it can be embedded into existing applications.
 
 ### Hubs
 
+A _hub_ is an event distribution bus to which flows are attached. In most cases, an x2 process maintains only one single hub with it. Once an event is _posted_ up to a hub, every attached flow is notified with it.
+
+While a flow usually performs precise dispatching, a hub performs blind distribution, meaning that a posted event is pushed into all the attached flows regardless of whether they subscribed for that specific event or not.
+
 ### Links
+
+A _link_ is a special kind of flow, which provides inter-process communication across local or remote x2 processes. Normally links are divided into clients and servers according to whether they actively initiate a session or passively wait for one.
