@@ -35,3 +35,5 @@ While a flow usually performs precise dispatching, a hub performs blind distribu
 ### Links
 
 A _link_ is a special kind of flow, which provides inter-process communication across local or remote x2 processes. Normally links are divided into clients and servers according to whether they actively initiate a session or passively wait for one.
+
+Since a link effectively isolates the communication details from the application logic, it plays the key role in building flexible distributed applications with x2.
