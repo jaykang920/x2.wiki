@@ -4,7 +4,7 @@ Any port of x2 is required to implement all of the core concepts described below
 
 Distributed applications usually depend on certain knowledge shared among their participating peers. This kind of shared knowledge includes common data structure and communication message format.
 
-The shared knowledge of an application, defined in definition files, are _x-piled_ (means trans-piled or cross-piled) into corresponding source files to form a part of the entire application.
+The shared knowledge of an application, defined in definition files, are _x-piled_ (trans-piled or cross-piled) into corresponding source files to form a part of the entire application.
 
 ### Cells
 
@@ -24,7 +24,7 @@ Structural components are used to organize an x2 application with a simple and u
 
 A _flow_ is an independent execution unit that consumes or produces events. Flows need to be attached to the hub in order to be notified with application events. Each flow has its own event queue (if required) and execution context, but its implementation details are not regulated.
 
-Please note that a flow is not necessarily a thread. Though we usually use single-threaded flows to make things simple, some flows may run multiple threads simultaneously. A few flows do not even have its own thread so that it can be embedded into existing applications.
+Please note that a flow is not necessarily a thread. Though we usually use single-threaded flows to keep things simple, some flows may run multiple threads simultaneously. A few flows do not even have its own thread so that it can be embedded into existing applications.
 
 ### Hubs
 
