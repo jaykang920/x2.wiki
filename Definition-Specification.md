@@ -1,4 +1,4 @@
-## Data Types
+## Built-In Data Types
 
 ### Primitive Data Types
 
