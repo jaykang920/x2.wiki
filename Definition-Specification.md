@@ -13,7 +13,7 @@
 |float32|Single-precision (4-byte) floating point number|
 |float64|Double-precision (8-byte) floating point number|
 |string|UTF-8 encoded character string|
-|datetime|Represents an instant in time, typically expressed as a date and time of day in UTC|
+|datetime|Represents an instant in time, typically expressed as a date and time of day in UTC (Coordinated Universal Time)|
 
 ### Composite Data Types
 
