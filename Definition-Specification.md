@@ -1,28 +1,32 @@
+version 0.2
+
 # Definition
 
 ## Definition Unit
 
 The x2 definition of an application domain is x-piled by its unit, which is normally a single text file.
-An x2 definition unit has the following attributes:
+An x2 definition unit has the following attributes.
 
-* namespace
-** optional
-** Source package path where the x-piled source file resides
+### namespace
+
+Specifies the source package path where the x-piled source file resides. If this optional attribute is omitted, then the resultant source file would belong to the global (unnamed or default) package of the target language.
 
 ## Definition Elements
 
-An x2 definition unit may have one or more of the following elements:
+An x2 definition unit may have one or more of the following elements.
 
-|Element|Child Element|
-|consts|const|
-|cell|property|
-|event|property|
+### consts
+
+Defines a set of shared constant name/value pairs.
+
+|Attribute|Description|
+|---------|-----------|
+|name (required)|Name of the constant set|
+|type (optional)|Type of the child constants|
 
 ### cell
 
 ### event
-
-### constant
 
 ## Built-In Data Types
 
