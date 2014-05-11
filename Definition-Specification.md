@@ -85,7 +85,7 @@ A property data type may be either one of the following built-in types or anothe
 |int64|8-byte (64-bit) signed integer|0|
 |float32|Single-precision (4-byte) floating point number|0.0|
 |float64|Double-precision (8-byte) floating point number|0.0|
-|string|UTF-8 encoded character string|"" (empty string)|
+|string|UTF-8 encoded character string|""|
 |datetime|Represents an instant in time, typically expressed as a date and time of day in UTC (Coordinated Universal Time)|undefined|
 
 ### Composite Data Types
