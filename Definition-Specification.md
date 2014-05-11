@@ -71,6 +71,8 @@ An **event** element may contain one or more of the child elements of a **cell**
 
 ## Built-In Data Types
 
+A property data type may be either one of the following built-in types or another cell/event type.
+
 ### Primitive Data Types
 
 |Name|Description|
