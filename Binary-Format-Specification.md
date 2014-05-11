@@ -4,13 +4,13 @@
 
 The variable-length encoding of 32/64-bit integer values relies on base-128 encoding, where each byte, except the last one, has the MSB (most significant bit) set indicating that there are further bytes to come. The lower 7 bits of each byte are used to store the two's complement representation of the number in groups of 7 bits, **most significant group first**.
 
-|Range|Encoded Bytes|
+|32-bit Integer Range|Encoded Bytes|
 |-----|-------------|
 | 0x00000000 - 0x0000007f | 0xxxxxxx |
 | 0x00000080 - 0x00003fff | 1xxxxxxx 0xxxxxxx |
-| 0x00004000 - 0x001fffff |1xxxxxxx 1xxxxxxx 0xxxxxxx|
-| 0x00200000 - 0x0fffffff |1xxxxxxx 1xxxxxxx 1xxxxxxx 0xxxxxxx|
-| 0x10000000 - 0xffffffff |1xxxxxxx 1xxxxxxx 1xxxxxxx 1xxxxxxx 0000xxxx|
+| 0x00004000 - 0x001fffff | 1xxxxxxx 1xxxxxxx 0xxxxxxx |
+| 0x00200000 - 0x0fffffff | 1xxxxxxx 1xxxxxxx 1xxxxxxx 0xxxxxxx |
+| 0x10000000 - 0xffffffff | 1xxxxxxx 1xxxxxxx 1xxxxxxx 1xxxxxxx 0000xxxx |
 
 ### Fixed-Length Integer Encoding
 
