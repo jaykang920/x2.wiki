@@ -1,7 +1,3 @@
-version 0.2
-
-# Definition
-
 ## Definition Unit
 
 The x2 definition of an application domain is x-piled by each unit, which is normally a single text file.
