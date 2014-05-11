@@ -16,6 +16,4 @@
 
 ### Wire Format
 
-[[Wire Format Specification]]
-
-[[Binary Format]]
+[[Binary Format Specification]]
