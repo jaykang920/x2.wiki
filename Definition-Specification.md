@@ -94,3 +94,14 @@ A property data type may be either one of the following built-in types or anothe
 |----|-----------|-------------|
 |list(T)|An ordered list of values|null|
 |map(K, V)|A collection of key/value pairs|null|
+
+# XML Definition Format
+
+The XML definition format does not have a DTD schema yet.
+
+Follows the skeletal structure of the XML definition file.
+
+```xml
+<x2 namespace="">
+</x2>
+```
