@@ -22,12 +22,12 @@ Defines a set of shared constant name/value pairs.
 |Attribute|Description|
 |---------|-----------|
 |name (required)|Name of the constant set|
-|type (optional)|Type of the child constants|
+|type (optional)|Type of the child constants (int32 by default)|
 
 The value of the **type** attribute of a **consts** element is limited to the built-in primitive data types.
 A **consts** element may contain one or more of the following child elements.
 
-* const
+* **const**
 
 Defines a constant value.
 
@@ -42,10 +42,32 @@ Defines an x2 cell.
 |Attribute|Description|
 |---------|-----------|
 |name (required)|Name of the cell|
+|extends (optional)|Parent cell which this cell inherits from|
 
+A **cell** element may contain one or more of the following child elements.
 
+* **property**
+
+Defines a cell property.
+
+|Attribute|Description|
+|---------|-----------|
+|name (required)|Name of the property|
+|type (required)|Data type of the property|
+
+A property element may have a specified default value.
 
 ### event
+
+Defines an x2 event.
+
+|Attribute|Description|
+|---------|-----------|
+|name (required)|Name of the cell|
+|id (required)|Event type identifier that is unique within the application domain|
+|extends (optional)|Parent cell which this cell inherits from|
+
+An **event** element may contain one or more of the child elements of a **cell**.
 
 ## Built-In Data Types
 
