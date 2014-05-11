@@ -24,7 +24,7 @@ Defines a set of shared constant name/value pairs.
 |name (required)|Name of the constant set|
 |type (optional)|Type of the child constants|
 
-The value of the **type** attribute of a **consts** element is limited to the built-in data types [pd](### Primitive Data Types)
+The value of the **type** attribute of a **consts** element is limited to the built-in data types [pd](#Primitive Data Types)
 
 ### cell
 
