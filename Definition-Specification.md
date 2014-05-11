@@ -20,4 +20,4 @@
 |Name|Description|
 |----|-----------|
 |list(T)|An ordered list of values|
-|map(K, V)|A collection of name/value pairs|
+|map(K, V)|A collection of key/value pairs|
