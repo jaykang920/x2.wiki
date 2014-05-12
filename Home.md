@@ -17,3 +17,5 @@
 ### Wire Format
 
 [[Binary Format Specification]]
+
+[[Link-Specific Format]]
