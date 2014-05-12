@@ -31,16 +31,16 @@ Each built-in data types in x2 is encoded as follows.
 
 |Primitive Data Type|Encoding|
 |-------------------|--------|
-|bool|1 byte|
+|bool|1 byte (0 for false, 1 for true)|
 |byte|1 byte|
 |int8|1 byte|
-|int16|Fixed 16-bit integer|
+|int16|Fixed 16-bit signed integer|
 |int32|ZigZag encoded signed 32-bit integer|
 |int64|ZigZag encoded signed 64-bit integer|
-|float32|Fixed 32 bits|
-|float64|Fixed 64 bits|
+|float32|Fixed 32 bits (IEEE 754 single-precision)|
+|float64|Fixed 64 bits (IEEE 754 double-precision)|
 |string|32-bit integer Length in unsigned LEB128, followed by UTF-8 encoded bytes|
-|datetime|Fixed 64-bit integer|
+|datetime|Fixed 64-bit signed integer that represents the number of microseconds elapsed since Unix epoch (00:00:00.000 on 1 January 1970 UTC)|
 
 |Composite Data Type|Encoding|
 |-------------------|--------|
