@@ -39,13 +39,13 @@ Each built-in data types in x2 is encoded as follows.
 |int64|ZigZag encoded signed 64-bit integer|
 |float32|Fixed 32 bits|
 |float64|Fixed 64 bits|
-|string|Length in unsigned LEB128, followed by UTF-8 encoded bytes|
+|string|32-bit integer Length in unsigned LEB128, followed by UTF-8 encoded bytes|
 |datetime|Fixed 64-bit integer|
 
 |Composite Data Type|Encoding|
 |-------------------|--------|
-|list(T)|Count in unsigned LEB128, followed by sequence of value type|
-|map(K, V)|Count in unsigned LEB128, followed by sequence of key-value pairs|
+|list(T)|32-bit integer count in unsigned LEB128, followed by sequence of value type|
+|map(K, V)|32-bit integer count in unsigned LEB128, followed by sequence of key-value pairs|
 
 ### Encoding User-Defined Types
 
@@ -53,6 +53,6 @@ x2 cells and events maintain their own fingerprints to keep track of which prope
 
 |Field|Description|
 |-----|-----------|
-|Length|Fingerprint length in bytes, unsigned LEB128 encoded|
+|Length|32-bit integer fingerprint length in bytes, unsigned LEB128 encoded|
 |Bytes|Sequence of fingerprint bytes, least significant byte first|
 
