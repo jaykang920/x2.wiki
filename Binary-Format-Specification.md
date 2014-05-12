@@ -49,10 +49,24 @@ Each built-in data types in x2 is encoded as follows.
 
 ### Encoding User-Defined Types
 
-x2 cells and events maintain their own fingerprints to keep track of which property has been set explicitly. A x2 fingerprint is encoded as follows.
+x2 cells and events maintain their own fingerprints to keep track of which property has been set explicitly.  And the fingerprints should precede their user-defined properties to determine which property is to be encoded/decoded. An x2 fingerprint is encoded as follows.
 
 |Field|Description|
 |-----|-----------|
 |Length|32-bit integer fingerprint length in bytes, unsigned LEB128 encoded|
 |Bytes|Sequence of fingerprint bytes, least significant byte first|
 
+An x2 cell is encoded as follows. Please note that a cell does not have any type identifier. In order for a cell to be transferred across processes, it should be contained in an x2 event.
+
+|Field|Description|
+|-----|-----------|
+|Fingerprint|Fingerprint encoded|
+|Properties|Sequence of property values which are marked in the fingerprint|
+
+An x2 event is the only entity that can be transferred between x2 processes, and it is encoded as follows.
+
+|Field|Description|
+|-----|-----------|
+|Type Identifier|Signed 32-bit integer event type identifier, ZigZag encoded|
+|Fingerprint|Fingerprint encoded|
+|Properties|Sequence of property values which are marked in the fingerprint|
