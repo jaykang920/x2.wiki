@@ -71,11 +71,11 @@ An x2 event is the only entity that can be transferred between x2 processes, and
 |Fingerprint|Fingerprint encoded|
 |Properties|Sequence of property values which are marked in the fingerprint|
 
-## Link-Specific Encoding
+## Link-Specific Format
 
 ### TCP Socket Link
 
-In TCP socket links, an encoded event is preceded by a 32-bit integer length, unsigned LEB128 encoded.
+In TCP socket links, an encoded event is transferred as follows.
 
 |Field|Description|
 |-----|-----------|
