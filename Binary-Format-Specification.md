@@ -51,7 +51,7 @@ x2 cells and events maintain their own fingerprints to keep track of which prope
 |Field|Description|
 |-----|-----------|
 |Length|32-bit integer fingerprint length in bytes, unsigned LEB128 encoded|
-|Bytes|Ordered sequence of fingerprint bytes, least significant byte first|
+|Bytes|Sequence of fingerprint bytes, least significant byte first|
 
 An x2 cell is encoded as follows. Please note that a cell does not have any type identifier. In order for a cell to be transferred across processes, it should be contained in an x2 event.
 
@@ -66,7 +66,7 @@ An x2 event is the only entity that can be transferred, saved, or retrieved with
 |-----|-----------|
 |Type Identifier|Signed 32-bit integer event type identifier, ZigZag encoded|
 |Fingerprint|Fingerprint encoded|
-|Properties|Sequence of property values which are marked in the fingerprint|
+|Properties|Ordered sequence of property values which are marked in the fingerprint|
 
 ## Link-Specific Format
 
