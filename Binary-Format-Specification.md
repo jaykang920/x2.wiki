@@ -70,3 +70,14 @@ An x2 event is the only entity that can be transferred between x2 processes, and
 |Type Identifier|Signed 32-bit integer event type identifier, ZigZag encoded|
 |Fingerprint|Fingerprint encoded|
 |Properties|Sequence of property values which are marked in the fingerprint|
+
+## Link-Specific Encoding
+
+### TCP Socket Link
+
+In TCP socket links, an encoded event is preceded by a 32-bit integer length, unsigned LEB128 encoded.
+
+|Field|Description|
+|-----|-----------|
+|Length|32-bit integer length in unsigned LEB128|
+|Event|x2 event encoded|
