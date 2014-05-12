@@ -33,10 +33,10 @@ Each primitive data types in x2 are encoded as follows.
 |byte|1 byte|
 |int8|1 byte|
 |int16|Fixed 16-bit integer|
-|int32|ZigZag encoding for signed 32-bit integer|
-|int64|ZigZag encoding for signed 64-bit integer|
+|int32|ZigZag encoded signed 32-bit integer|
+|int64|ZigZag encoded signed 64-bit integer|
 |float32|Fixed 32 bits|
 |float64|Fixed 64 bits|
-|string|Length in LEB128, followed by UTF-8 encoded bytes|
+|string|Length in unsigned LEB128, followed by UTF-8 encoded bytes|
 |datetime|Fixed 64-bit integer|
 
