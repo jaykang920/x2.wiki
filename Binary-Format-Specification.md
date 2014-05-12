@@ -75,9 +75,9 @@ An x2 event is the only entity that can be transferred between x2 processes, and
 
 ### TCP Socket Link
 
-In TCP socket links, an encoded event is transferred as follows.
+In TCP socket links, an x2 event is transferred as follows.
 
 |Field|Description|
 |-----|-----------|
-|Length|32-bit integer length in unsigned LEB128|
-|Event|x2 event encoded|
+|Length|32-bit integer length of the following encoded event, unsigned LEB128 encoded|
+|Event|Event encoded|
