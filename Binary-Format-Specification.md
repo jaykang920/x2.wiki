@@ -32,8 +32,8 @@ Each built-in data types in x2 is encoded as follows.
 |Primitive Data Type|Encoding|
 |-------------------|--------|
 |bool|1 byte (0 for false, 1 for true)|
-|byte|1 byte|
-|int8|1 byte|
+|byte|unsigned byte|
+|int8|8-bit signed integer|
 |int16|Fixed 16-bit signed integer|
 |int32|ZigZag encoded signed 32-bit integer|
 |int64|ZigZag encoded signed 64-bit integer|
