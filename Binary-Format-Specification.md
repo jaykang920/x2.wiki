@@ -63,7 +63,7 @@ An x2 cell is encoded as follows. Please note that a cell does not have any type
 |Fingerprint|Fingerprint encoded|
 |Properties|Sequence of property values which are marked in the fingerprint|
 
-An x2 event is the only entity that can be transferred between x2 processes, and it is encoded as follows.
+An x2 event is the only entity that can be transferred, saved, or retrieved with its type identifier, and it is encoded as follows.
 
 |Field|Description|
 |-----|-----------|
