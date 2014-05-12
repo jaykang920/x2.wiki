@@ -18,4 +18,4 @@
 
 [[Binary Format Specification]]
 
-[[Link-Specific Format]]
+[[Link Specific Format]]
