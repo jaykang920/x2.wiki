@@ -25,10 +25,12 @@ The fixed-length encoding of integer values follows network (big-endian) byte or
 
 ## Binary Format
 
-Each primitive data types in x2 are encoded as follows.
+### Encoding Built-In Types
 
-|Data Type|Encoding|
-|---------|--------|
+Each built-in data types in x2 is encoded as follows.
+
+|Primitive Data Type|Encoding|
+|-------------------|--------|
 |bool|1 byte|
 |byte|1 byte|
 |int8|1 byte|
@@ -40,3 +42,9 @@ Each primitive data types in x2 are encoded as follows.
 |string|Length in unsigned LEB128, followed by UTF-8 encoded bytes|
 |datetime|Fixed 64-bit integer|
 
+|Composite Data Type|Encoding|
+|-------------------|--------|
+|list(T)|Count in unsigned LEB128, followed by sequence of value type|
+|map(K, V)|Count in unsigned LEB128, followed by sequence of key-value pairs|
+
+### Encoding User-Defined Types
