@@ -84,6 +84,8 @@ A property data type may be either one of the following built-in types or anothe
 |string|UTF-8 encoded character string|""|
 |datetime|Represents an instant in time, typically expressed as a date and time of day in UTC (Coordinated Universal Time)|undefined|
 
+Please not the x2 definition does not support unsigned integer types except a byte, since some platforms or languages does not support unsigned integers.
+
 ### Composite Data Types
 
 |Name|Description|Default Value|
