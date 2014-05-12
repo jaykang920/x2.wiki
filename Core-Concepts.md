@@ -16,6 +16,9 @@ An _event_ is just a special kind of cell that can travel across different flows
 
 Basically being a cell, an event may contain another cells, hence another events.
 
+### Fingerprints
+
+
 ## Structural Components
 
 Structural components are used to organize an x2 application with a simple and unified design approach.
