@@ -2,7 +2,7 @@
 
 ### Variable-Length Integer Encoding
 
-The variable-length encoding of 32/64-bit integer values relies on base-128 variants (or unsigned LEB128), where each byte, except the last one, has the MSB (most significant bit) set indicating that there are further bytes to come. The lower 7 bits of each byte are used to store the two's complement representation of the number in groups of 7 bits, least significant group first.
+The variable-length encoding of 32/64-bit integer values relies on base-128 variants (unsigned LEB128), where each byte, except the last one, has the MSB (most significant bit) set indicating that there are further bytes to come. The lower 7 bits of each byte are used to store the two's complement representation of the number in groups of 7 bits, least significant group first.
 
 |32-bit Integer Range|Encoded Bytes (LSG First)|
 |--------------------|-------------------------|
@@ -12,7 +12,7 @@ The variable-length encoding of 32/64-bit integer values relies on base-128 vari
 | 0x00200000 - 0x0fffffff | 1xxxxxxx 1xxxxxxx 1xxxxxxx 0xxxxxxx |
 | 0x10000000 - 0xffffffff | 1xxxxxxx 1xxxxxxx 1xxxxxxx 1xxxxxxx 0000xxxx |
 
-For signed 32/64-bit integer values, instead of a bit complicated signed LEB128, we adopt Google Protocol Buffers' ZigZag encoding, where they are encoded with unsigned LEB128 along with the following transform:
+For signed 32/64-bit integer values, instead of signed LEB128, we adopt Google Protocol Buffers' more simple method (so-called ZigZag encoding), where they are encoded with unsigned LEB128 along with the following transform:
 
 ```c
 (n << 1) ^ (n >> 31)  // for 32 bits
@@ -24,4 +24,19 @@ For signed 32/64-bit integer values, instead of a bit complicated signed LEB128,
 The fixed-length encoding of integer values follows network (big-endian) byte order.
 
 ## Binary Format
+
+Each primitive data types in x2 are encoded as follows.
+
+|Data Type|Encoding|
+|---------|--------|
+|bool|1 byte|
+|byte|1 byte|
+|int8|1 byte|
+|int16|Fixed 16-bit integer|
+|int32|ZigZag encoding for signed 32-bit integer|
+|int64|ZigZag encoding for signed 64-bit integer|
+|float32|Fixed 32 bits|
+|float64|Fixed 64 bits|
+|string|Length in LEB128, followed by UTF-8 encoded bytes|
+|datetime|Fixed 64-bit integer|
 
