@@ -51,6 +51,8 @@ Each built-in data types in x2 is encoded as follows.
 
 x2 cells and events maintain their own fingerprints to keep track of which property has been set explicitly. A x2 fingerprint is encoded as follows.
 
+|Field|Description|
+|-----|-----------|
 |Length|Fingerprint length in bytes, unsigned LEB128 encoded|
 |Bytes|Sequence of fingerprint bytes, least significant byte first|
 
