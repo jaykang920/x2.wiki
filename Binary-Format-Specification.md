@@ -12,12 +12,14 @@ The variable-length encoding of 32/64-bit integer values relies on base-128 vari
 | 0x00200000 - 0x0fffffff | 1xxxxxxx 1xxxxxxx 1xxxxxxx 0xxxxxxx |
 | 0x10000000 - 0xffffffff | 1xxxxxxx 1xxxxxxx 1xxxxxxx 1xxxxxxx 0000xxxx |
 
-For signed 32/64-bit integer values, instead of signed LEB128, we adopt Google Protocol Buffers' more simple method (so-called ZigZag encoding), where they are encoded with unsigned LEB128 along with the following transform:
+For signed 32/64-bit integer values, instead of signed LEB128, we adopt Google Protocol Buffers' more simple method (so-called ZigZag encoding), where they are encoded with unsigned LEB128 along with the following manipulation:
 
 ```c
 (n << 1) ^ (n >> 31)  // for 32 bits
 (n << 1) ^ (n >> 63)  // for 64 bits
 ```
+
+where the second shift (n >> 31/63) is an arithmetic shift so that the (n << 1) part is negated for negative numbers.
 
 ### Fixed-Length Integer Encoding
 
