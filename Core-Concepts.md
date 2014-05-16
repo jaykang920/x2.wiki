@@ -18,6 +18,7 @@ Basically being a cell, an event may contain another cells, hence another events
 
 ### Fingerprints
 
+A _fingerprint_ is a set of boolean values indicating whether each cell/event proprerty has been touched (explicitly assigned) or not. Precise event dispatching and efficient wire encoding of x2 relies on the fingerprints that keeps track of the properties status.
 
 ## Structural Components
 
