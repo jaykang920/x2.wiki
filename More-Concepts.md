@@ -2,6 +2,8 @@
 
 ### Constants
 
+Shared constants may be defined in x2 definition files. Usually x2 event type identifiers are defined as shared integer constants.
+
 ## Structural Components
 
 ### Cases
