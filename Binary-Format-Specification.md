@@ -35,6 +35,7 @@ Each built-in data types in x2 is encoded as follows.
 |----|--------|
 |bool|1 byte (0 for false, 1 for true)|
 |byte|unsigned byte|
+|bytes|32-bit integer count in unsigned LEB128, followed by the sequence of raw bytes|
 |int8|8-bit signed integer|
 |int16|Fixed 16-bit signed integer|
 |int32|ZigZag encoded signed 32-bit integer|
@@ -43,8 +44,8 @@ Each built-in data types in x2 is encoded as follows.
 |float64|Fixed 64 bits (IEEE 754 double-precision)|
 |string|32-bit integer Length in unsigned LEB128, followed by UTF-8 encoded bytes|
 |datetime|Fixed 64-bit signed integer that represents the number of microseconds elapsed since Unix epoch (00:00:00.000 on 1 January 1970)|
-|list(T)|32-bit integer count in unsigned LEB128, followed by sequence of value type|
-|map(K, V)|32-bit integer count in unsigned LEB128, followed by sequence of key-value pairs|
+|list(T)|32-bit integer count in unsigned LEB128, followed by the sequence of value type|
+|map(K, V)|32-bit integer count in unsigned LEB128, followed by the sequence of key-value pairs|
 
 ### Encoding User-Defined Types
 
