@@ -75,6 +75,7 @@ A property data type may be either one of the following built-in types or anothe
 |----|-----------|-------------|
 |bool|Boolean (true/false) value|false|
 |byte|1-byte (8-bit) unsigned integer|0|
+|bytes|Fixed-length array of bytes|null|
 |int8|1-byte (8-bit) signed integer|0|
 |int16|2-byte (16-bit) signed integer|0|
 |int32|4-byte (32-bit) signed integer|0|
