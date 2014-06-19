@@ -4,5 +4,15 @@ In TCP socket links, an x2 event is transferred as follows.
 
 |Field|Description|
 |-----|-----------|
-|Length|32-bit integer length of the following in bytes, unsigned LEB128 encoded|
+|Header|32-bit unsigned integer header, unsigned LEB128 encoded|
 |Event|Event encoded|
+
+### Header format
+
+|Bits|Description|
+|bit31~bit1|Payload length in bytes, unsigned LEB128 encoded|
+|bit0 (LSB)|Boolean flag indicating whether the payload has been transformed or not|
+
+<pre>
+header = (length << 1) | (transformed ? 1: 0)
+</pre>
