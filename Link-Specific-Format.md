@@ -13,6 +13,6 @@ In TCP socket links, an x2 event is transferred as follows.
 |bit31~bit1|Payload length in bytes, unsigned LEB128 encoded|
 |bit0 (LSB)|Boolean flag indicating whether the payload has been transformed or not|
 
-<pre>
+<code>
 header = (length << 1) | (transformed ? 1: 0)
-</pre>
+</code>
