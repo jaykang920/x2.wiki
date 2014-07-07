@@ -7,6 +7,8 @@ An x2 definition unit has the following attributes.
 
 Specifies the source package path where the x-piled source file resides. If this optional attribute is omitted, then the resultant source file would belong to the global (unnamed or default) package of the target language.
 
+Each sub-path of the composite package path should be separated by a forward slash ('/') as a package path separator, regardless of the target language.
+
 ## Definition Elements
 
 An x2 definition unit may have one or more of the following elements.
