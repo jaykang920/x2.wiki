@@ -1,4 +1,5 @@
 Any port of x2 is required to implement all of the core concepts described below.
+In addition, ports of x2 may include [[additional common concepts|More-Concepts]] to help specific aspects of application development.
 
 ## Shared Knowledge
 
