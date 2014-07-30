@@ -7,11 +7,11 @@ In TCP socket links, an x2 event is transferred as follows.
 |Header|32-bit unsigned integer header, unsigned LEB128 encoded|
 |Event|Event encoded|
 
-### Header format
+### Header Integer format
 
 |Bits|Description|
 |----|-----------|
-|bit31~bit1|Payload length in bytes, unsigned LEB128 encoded|
+|bit31~bit1|Payload length in bytes: positive 32-bit integer left-shifted by 1 bit|
 |bit0 (LSB)|Boolean flag indicating whether the payload has been transformed or not|
 
 <code>
