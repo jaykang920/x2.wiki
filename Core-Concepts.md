@@ -29,7 +29,7 @@ Structural components are used to organize an x2 application with a simple and u
 
 A _flow_ is an independent execution unit that consumes or produces events. Flows need to be attached to the hub in order to be notified with application events. Each flow has its own event queue (if required) and execution context, but its implementation details are not regulated.
 
-Please note that a flow is not necessarily a thread. Though we usually use single-threaded flows to keep things simple, some flows may run multiple threads simultaneously. A few flows do not even have its own thread so that it can be embedded into existing applications.
+Please note that a flow is not necessarily a thread. Though we usually use single-threaded flows to keep things simple, some flows may run multiple threads simultaneously. Some flows do not even have its own thread so that it can be embedded into existing applications.
 
 ### Hubs
 
@@ -39,6 +39,6 @@ While a flow usually performs precise dispatching, a hub performs blind distribu
 
 ### Links
 
-A _link_ is a special kind of flow, which provides inter-process communication across local or remote x2 processes. Normally links are divided into clients and servers according to whether they actively initiate a session or passively wait for one.
+A _link_ is a special kind of flow (or case, more desirably), which provides inter-process communication across local or remote x2 processes. Normally links are divided into clients and servers according to whether they actively initiate a session or passively wait for one.
 
 Since a link effectively isolates the communication details from the application logic, it plays the key role in building flexible distributed applications with x2.
