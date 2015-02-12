@@ -77,7 +77,6 @@ A property data type may be either one of the following built-in types or anothe
 |----|-----------|-------------|
 |bool|Boolean (true/false) value|false|
 |byte|1-byte (8-bit) unsigned integer|0|
-|bytes|Fixed-length array of bytes|null|
 |int8|1-byte (8-bit) signed integer|0|
 |int16|2-byte (16-bit) signed integer|0|
 |int32|4-byte (32-bit) signed integer|0|
@@ -93,5 +92,5 @@ Please note that the x2 definition does not support unsigned integer types excep
 
 |Name|Description|Default Value|
 |----|-----------|-------------|
+|bytes|Fixed-length array of bytes|null|
 |list(T)|An ordered list of values|null|
-|map(K, V)|A collection of key/value pairs|null|
