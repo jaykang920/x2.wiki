@@ -39,8 +39,8 @@ Each built-in data types in x2 is encoded as follows.
 |int16|Fixed 16-bit signed integer|
 |int32|ZigZag encoded signed 32-bit integer|
 |int64|ZigZag encoded signed 64-bit integer|
-|float32|Fixed little-endian 32 bits (IEEE 754 single-precision)|
-|float64|Fixed little-endian 64 bits (IEEE 754 double-precision)|
+|float32|Fixed big-endian 32 bits (IEEE 754 single-precision)|
+|float64|Fixed big-endian 64 bits (IEEE 754 double-precision)|
 |string|32-bit integer Length in unsigned LEB128, followed by UTF-8 encoded bytes|
 |datetime|Fixed 64-bit signed integer that represents the number of microseconds elapsed since Unix epoch (00:00:00.000 on 1 January 1970)|
 |bytes|32-bit integer count in unsigned LEB128, followed by the sequence of raw bytes|
