@@ -5,7 +5,7 @@ In TCP socket links, an x2 event is transferred as follows.
 |Field|Description|
 |-----|-----------|
 |Header|32-bit unsigned integer header, unsigned LEB128 encoded|
-|Event|Event encoded|
+|Event|Event encoded, except the preceding length|
 
 ### Header Integer format
 
