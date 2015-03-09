@@ -59,6 +59,7 @@ An x2 cell is encoded as follows. Please note that a cell does not have any type
 
 |Field|Description|
 |-----|-----------|
+|Length|32-bit integer cell length in bytes, unsigned LEB128 encoded|
 |Fingerprint|Fingerprint encoded|
 |Properties|Ordered sequence of property values which are marked in the fingerprint|
 
@@ -66,6 +67,9 @@ An x2 event is the only entity that can be transferred, saved, or retrieved with
 
 |Field|Description|
 |-----|-----------|
+|Length|32-bit integer event length in bytes, unsigned LEB128 encoded|
 |Type Identifier|Signed 32-bit integer event type identifier, ZigZag encoded|
 |Fingerprint|Fingerprint encoded|
 |Properties|Ordered sequence of property values which are marked in the fingerprint|
+
+A null reference is expressed by a length value zero(0).
