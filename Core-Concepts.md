@@ -13,7 +13,7 @@ A _cell_ is a predefined common data structure shared among x2 processes that se
 
 ### Events
 
-An _event_ is just a special kind of cell that can travel across different flows. In order for a recipient to identify the events it receives, events carry their own type identifiers unique within a single application domain.
+An _event_ is just a special kind of cell that can travel across different flows. In order for a remote recipient to identify the events it receives, events carry their own type identifiers unique within a single application domain.
 
 Basically being a cell, an event may contain another cells, hence another events.
 
