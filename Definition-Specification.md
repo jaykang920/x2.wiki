@@ -40,7 +40,7 @@ Defines an x2 cell.
 |Attribute|Description|
 |---------|-----------|
 |name (required)|Name of the cell|
-|extends (optional)|Parent cell which this cell inherits from|
+|base (optional)|Parent cell which this cell inherits from|
 
 A **cell** element may contain one or more of the following child elements.
 
@@ -63,7 +63,7 @@ Defines an x2 event.
 |---------|-----------|
 |name (required)|Name of the cell|
 |id (required)|Event type identifier that is unique within the application domain|
-|extends (optional)|Parent cell which this cell inherits from|
+|base (optional)|Parent cell which this cell inherits from|
 
 An **event** element may contain one or more of the child elements of a **cell**.
 
