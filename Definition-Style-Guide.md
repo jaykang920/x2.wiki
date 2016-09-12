@@ -67,7 +67,7 @@ Events may be named in verb (passive especially) form to represent an occurrence
     <event name="PhonebookListReq" id="PhoneBookEventType.PhonebookListReq">
     </event>
     
-    <event name="PhonebookListReqp" id="PhoneBookEventType.PhonebookListResp">
+    <event name="PhonebookListResp" id="PhoneBookEventType.PhonebookListResp">
         <property name="Entries" type="list(PhonebookEntry)"/>
     </event>
 </x2>
