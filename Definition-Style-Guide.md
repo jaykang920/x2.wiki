@@ -1,4 +1,4 @@
-Though XML is the sole official definition format at this point, any text format can be used to build x2 definitions. However, regardless of the definition format, sticking to a consistent style helps keep your generated source files clear.
+Though XML is the sole official definition format at this point, any text format can be used to build x2 definitions. However, regardless of the definition format, sticking to a consistent style helps keep your generated source files clean.
 
 ## Capitalization
 
