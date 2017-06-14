@@ -7,12 +7,14 @@ Use PascalCase for all the user-provided identifiers. Since there is no behavior
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
 <x2 namespace="MyPhonebook">
+  <definitions>
     ...
     <cell name="PhonebookEntry">
         <property name="Name" type="string"/>
         <property name="PhoneNumber" type="string"/>
     </cell>
     ...
+  </definitions>
 </x2>
 ```
 
@@ -34,6 +36,7 @@ Constants are also named in PascalCase and their references use dot('.') to sepa
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
 <x2 namespace="MyPhonebook">
+  <definitions>
     ...
     <consts name="PhonebookEventType">
         <const name="PhoneNumberChanged">1</const>
@@ -42,6 +45,7 @@ Constants are also named in PascalCase and their references use dot('.') to sepa
     <event name="PhoneNumberChanged" id="PhoneBookEventType.PhoneNumberChanged">
         <property name="NewValue" type="string"/>
     </event>
+  </definitions>
 </x2>
 ```
 
@@ -52,6 +56,7 @@ Events may be named in verb (passive especially) form to represent an occurrence
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
 <x2 namespace="MyPhonebook">
+  <definitions>
     ...
     <consts name="PhonebookEventType">
         <const name="PhoneNumberChanged">1</const>
@@ -70,5 +75,6 @@ Events may be named in verb (passive especially) form to represent an occurrence
     <event name="PhonebookListResp" id="PhoneBookEventType.PhonebookListResp">
         <property name="Entries" type="list(PhonebookEntry)"/>
     </event>
+  </definitions>
 </x2>
 ```
